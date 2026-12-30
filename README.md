@@ -8,6 +8,10 @@ odgi builds pangenome variation graphs from GFA files and generates graph statis
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**ODGI 0.9.4** provides the CPU build of `odgi`. Its subcommands include `build` for GFAv1 input, `validate` for graph consistency and `viz` for static plots. GPU layouts are disabled.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
