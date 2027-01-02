@@ -2,9 +2,14 @@
 
 odgi builds pangenome variation graphs from GFA files and generates graph statistics and plots.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+odgi is developed by the [odgi project](https://github.com/pangenome/odgi). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `odgi` · `0.9.4-r1` · [Upstream](https://github.com/pangenome/odgi) · [TAFFISH Hub](https://taffish.github.io/en/apps/odgi/0.9.4-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `odgi` · `0.9.4-r1`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/odgi/0.9.4-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/odgi) and [GHCR](https://github.com/taffish/odgi/pkgs/container/odgi).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
